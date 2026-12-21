@@ -1,0 +1,33 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "alexander.animated-normal-face",
+	"name": "Animated Normal Face",
+	"version": "v1.0.0",
+	"developer": "Alexander",
+	"description": "Replaces the Normal difficulty face with an animated one.",
+	"tags": ["customization", "offline"],
+	"resources": {
+		"files": ["resources/*.png"]
+	},
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"description": "Show the animated face on Normal levels. Reopen the menu after changing this.",
+			"type": "bool",
+			"default": true
+		},
+		"size": {
+			"name": "Face Size",
+			"description": "Make the animated face bigger or smaller than the original. Reopen the menu after changing this.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 2.0,
+			"control": { "slider": true, "arrows": true, "arrow-step": 0.05 }
+		}
+	}
+}
