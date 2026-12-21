@@ -6,19 +6,30 @@
 	},
 	"id": "alexander.animated-normal-face",
 	"name": "Animated Normal Face",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "Alexander",
-	"description": "Replaces the Normal difficulty face with an animated one.",
-	"tags": ["customization", "offline"],
+	"description": "Replaces the Normal difficulty face with an animated one, everywhere it shows up.",
+	"tags": [
+		"customization",
+		"offline"
+	],
 	"resources": {
-		"files": ["resources/*.png"]
+		"files": [
+			"resources/*.png"
+		]
 	},
 	"settings": {
 		"enabled": {
 			"name": "Enabled",
-			"description": "Show the animated face on Normal levels. Reopen the menu after changing this.",
+			"description": "Show the animated face wherever the Normal face appears. Reopen the menu after changing this.",
 			"type": "bool",
 			"default": true
+		},
+		"match-face-size": {
+			"name": "Match Face Size",
+			"description": "Off: the whole animation, tongue included, fits in the original icon's space. On: the round face matches the original's size and the tongue hangs out below it. Reopen the menu after changing this.",
+			"type": "bool",
+			"default": false
 		},
 		"size": {
 			"name": "Face Size",
@@ -27,7 +38,11 @@
 			"default": 1.0,
 			"min": 0.5,
 			"max": 2.0,
-			"control": { "slider": true, "arrows": true, "arrow-step": 0.05 }
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"arrow-step": 0.05
+			}
 		}
 	}
 }
